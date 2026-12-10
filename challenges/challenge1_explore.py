@@ -9,7 +9,14 @@ from lib.connection import query
 def main() -> None:
     # Starting point: which tables exist.
     print(query("select table_name from information_schema.tables where table_schema = 'public'"))
-    # TODO: explore. query("select ...") gives you a polars DataFrame.
+
+    print(query("select count(*) as n_users from users"))
+
+    print(query("select distinct plan from users order by plan"))
+
+    print(query("select min(ts) as first_event from events"))
+
+
 
 
 if __name__ == "__main__":
