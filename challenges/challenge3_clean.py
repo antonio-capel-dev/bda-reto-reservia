@@ -10,6 +10,8 @@ def clean(events: pl.DataFrame, users: pl.DataFrame) -> pl.DataFrame:
     qa = users.filter(pl.col("email").str.ends_with("@reservia.test"))["id"].implode()
     return (
         events
+        # 0. La app 4.0 renombró el evento: "canceled" -> "cancelled"
+        .with_columns(pl.col("event_type").replace({"subscription_canceled": "subscription_cancelled"}))
         # 1. Quitar eventos de cuentas de prueba
         .filter(~pl.col("user_id").is_in(qa))
         # 2. Sacar el event_id del JSON y quitar duplicados
