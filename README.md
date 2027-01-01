@@ -43,7 +43,7 @@ Resultados del escenario académico, documentados en [DEFINITION.md](DEFINITION.
 | 2026-11 | 1762 | 80 | 4,5 % |
 | 2026-12 | 1754 | 61 | 3,5 % |
 
-Rango observado: **3,5–4,5 % mensual**. La normalización evita que el cambio de nombre de diciembre se interprete como cero bajas. La métrica no mide a clientes que dejan de usar la app sin cancelar.
+Rango observado: **3,5–4,5 % mensual**. La cifra de 216 bajas limpias de `DEFINITION.md` corresponde a septiembre–noviembre; tras normalizar el alias se añaden 61 bajas de diciembre (277 en total). La normalización evita que el cambio de nombre de diciembre se interprete como cero bajas. La métrica no mide a clientes que dejan de usar la app sin cancelar.
 
 ## Cómo ejecutar el reto
 
